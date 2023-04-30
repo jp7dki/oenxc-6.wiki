@@ -1,5 +1,7 @@
 # Nixie-Tube Clock (OENXC-6)
 
+![DSCF2007_mini](https://user-images.githubusercontent.com/6222867/235341224-d934566e-9e82-49d2-9c58-c2cddc767895.jpg)
+
 ## これは何
 ニキシー管時計 OENXC-6について情報をまとめています。
 
